@@ -1,0 +1,7 @@
+node_modules
+dist
+public/engine
+*.local
+.DS_Store
+.claude
+.wrangler
